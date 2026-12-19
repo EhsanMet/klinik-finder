@@ -1,0 +1,110 @@
+{
+  "updated_at": "2026-12-19 02:40",
+  "days": 30,
+  "total": 4,
+  "jobs": [
+    {
+      "refnr": "10001-1002820037-S",
+      "titel": "Weiterbildungsassistent (m/w/d) für HNO",
+      "firma": "Prof. Dr. Serkan Sertel",
+      "plz": "67061",
+      "ort": "Ludwigshafen am Rhein",
+      "strasse": "Rheinallee",
+      "bundesland": "Rheinland_Pfalz",
+      "location": "Ludwigshafen am Rhein (Rheinland_Pfalz)",
+      "published_at": "2026-03-24",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002820037-S",
+      "aa_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002820037-S",
+      "query_source": "Assistenzarzt HNO",
+      "score": 9.0,
+      "reasons": [
+        "Assistenzarzt / Weiterbildung (+2.5)",
+        "Fachrichtung HNO (+1.5)"
+      ]
+    },
+    {
+      "refnr": "10001-1000225585-S",
+      "titel": "Assistenzarzt (m/w/d) für Hals-Nasen-Ohren-Heilkunde",
+      "firma": "IMC International Medical Consulting UG",
+      "plz": "",
+      "ort": "",
+      "strasse": "",
+      "bundesland": "Thueringen",
+      "location": "Thueringen",
+      "published_at": "2024-05-15",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000225585-S",
+      "aa_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000225585-S",
+      "query_source": "Assistenzarzt HNO",
+      "score": 9.0,
+      "reasons": [
+        "Assistenzarzt / Weiterbildung (+2.5)",
+        "Fachrichtung HNO (+1.5)"
+      ]
+    },
+    {
+      "refnr": "10001-1000111337-S",
+      "titel": "Assistenzarzt (w/m/d) für HNO",
+      "firma": "IMC International Medical Consulting UG",
+      "plz": "",
+      "ort": "",
+      "strasse": "",
+      "bundesland": "Sachsen",
+      "location": "Sachsen",
+      "published_at": "2024-04-16",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000111337-S",
+      "aa_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000111337-S",
+      "query_source": "Assistenzarzt HNO",
+      "score": 9.0,
+      "reasons": [
+        "Assistenzarzt / Weiterbildung (+2.5)",
+        "Fachrichtung HNO (+1.5)"
+      ]
+    },
+    {
+      "refnr": "10001-1002405955-S",
+      "titel": "Ärztliche(r) Kollegin/Kollege für HNO-Praxis gesucht",
+      "firma": "HNO-Praxis Dr. Axel Schlottmann",
+      "plz": "18059",
+      "ort": "Rostock",
+      "strasse": "Robert-Koch-Str.",
+      "bundesland": "Mecklenburg_Vorpommern",
+      "location": "Rostock (Mecklenburg_Vorpommern)",
+      "published_at": "2026-01-13",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002405955-S",
+      "aa_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002405955-S",
+      "query_source": "HNO Klinik",
+      "score": 6.5,
+      "reasons": [
+        "Fachrichtung HNO (+1.5)"
+      ]
+    }
+  ],
+  "warnings": [],
+  "portals": [
+    {
+      "name": "Deutsches Ärzteblatt",
+      "desc": "Offizieller Stellenmarkt für HNO-Assistenzärzte",
+      "url": "https://aerztestellen.aerzteblatt.de/de/stellen/hals-nasen-ohrenheilkunde/assistenzarzt"
+    },
+    {
+      "name": "PraktischArzt",
+      "desc": "Assistenzarzt-Stellen HNO in Deutschland (Vollzeit)",
+      "url": "https://www.praktischarzt.de/?job_type=assistenzarzt&job_category=hals-nasen-ohrenheilkunde&job_location&radius=30&employment_type=[%27Vollzeit%27]&country=[%27Deutschland%27]"
+    },
+    {
+      "name": "medi-jobs",
+      "desc": "Fachärztliche & Assistenzarzt-Stellen HNO",
+      "url": "https://www.medi-jobs.de/jobsuche.php?umkreis=30&plzort=&bundesland=deutschland&land=Deutschland&berufsfeld=1&beruf=&einsatzgebiet=19&jobart=&was=&seite=1"
+    },
+    {
+      "name": "StepStone",
+      "desc": "Assistenzarzt HNO Suche",
+      "url": "https://www.stepstone.de/jobs/assistenzarzt-hno"
+    },
+    {
+      "name": "Kliniken.de",
+      "desc": "Krankenhaus-Stellenbörse HNO",
+      "url": "https://jobs.kliniken.de/jobs/arzt/hals-nasen-ohrenheilkunde"
+    }
+  ]
+}
