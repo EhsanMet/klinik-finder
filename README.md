@@ -10,7 +10,7 @@ Kostenlose, statische Web-App (GitHub Pages) für Ärztinnen und Ärzte in Weite
 
 ## Live-Seite
 
-`https://ehsanmet.github.io/hno-klinik-finder/`
+`https://ehsanmet.github.io/klinik-finder/`
 
 *(In GitHub: `Settings -> Pages -> Build and deployment -> Deploy from a branch -> main / docs`)*
 
