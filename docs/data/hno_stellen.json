@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-22 13:53",
+  "updated_at": "2026-12-23 13:38",
   "days": 30,
-  "total": 4,
+  "total": 5,
   "jobs": [
+    {
+      "refnr": "20456-2402640-S",
+      "titel": "Assistenzarzt (w/m/d) HNO-Heilkunde",
+      "firma": "Asklepios Kliniken Hamburg GmbH ASK St. Georg Personalabteilung",
+      "plz": "20099",
+      "ort": "Hamburg",
+      "strasse": "Lohmühlenstraße 5",
+      "bundesland": "Hamburg",
+      "location": "Hamburg",
+      "published_at": "2026-12-23",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2402640-S",
+      "aa_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2402640-S",
+      "query_source": "Assistenzarzt HNO",
+      "score": 9.5,
+      "reasons": [
+        "Assistenzarzt / Weiterbildung (+2.5)",
+        "Fachrichtung HNO (+1.5)",
+        "Klinik-/Einrichtungsbezug (+0.5)"
+      ]
+    },
     {
       "refnr": "10001-1002820037-S",
       "titel": "Weiterbildungsassistent (m/w/d) für HNO",
